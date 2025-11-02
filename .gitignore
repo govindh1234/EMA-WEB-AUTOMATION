@@ -1,0 +1,31 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Backup and temporary files
+*.tmp
+*.log
+*.vspscc
+*.vssscc
+*.cache
+*.dbmdl
+
+# Publish files
+*.publish.xml
+
+# Visual Studio folders
+.vs/
+
+# Configuration or environment files
+appsettings.Development.json
+.env
+
+# Other
+~$*
+
